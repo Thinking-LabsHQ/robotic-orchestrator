@@ -6,7 +6,7 @@ agent step, so decisions must cost milliseconds.
 import torch
 import torch.nn as nn
 
-from env import N_HIGH_ACTIONS, N_AGENTS
+from .env import N_HIGH_ACTIONS, N_AGENTS
 
 OBS_DIM = 8 * 9 + 5  # per-subtask 9 features x max 8 subtasks + 5 global
 HIDDEN = 96

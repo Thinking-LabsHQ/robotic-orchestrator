@@ -16,8 +16,10 @@ import numpy as np
 import torch
 import torch.nn as nn
 
-sys.path.insert(0, '/home/ubuntu/repos/visitor/robotic/training')
-sys.path.insert(0, '/home/ubuntu/repos/visitor/robotic/orchestrator')
+# the trainer machinery lives in the robotic-training repository:
+# clone it alongside this repo and pip-install it, or point ROBOTIC_TRAINING at it
+_training = os.environ.get('ROBOTIC_TRAINING', os.path.join(os.path.dirname(__file__), '..', '..', 'robotic-training', 'code'))
+sys.path.insert(0, os.path.abspath(_training))
 from trainer import Trainer, make_optimizer
 from t5_throughput import TinyLM
 

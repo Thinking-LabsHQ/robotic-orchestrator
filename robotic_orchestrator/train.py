@@ -10,9 +10,9 @@ import time
 import numpy as np
 import torch
 
-from env import make_episode, N_HIGH_ACTIONS, N_AGENTS, ACT_TERMINATE
-from model import OrchestratorNet, masked_categorical
-from expert import expert_action, evaluate_heuristic
+from .env import make_episode, N_HIGH_ACTIONS, N_AGENTS, ACT_TERMINATE
+from .model import OrchestratorNet, masked_categorical
+from .expert import expert_action, evaluate_heuristic
 
 DEV = torch.device('cpu')
 

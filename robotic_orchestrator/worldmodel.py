@@ -16,8 +16,8 @@ import torch
 import torch.nn as nn
 
 sys.path.insert(0, '/home/ubuntu/repos/visitor/robotic/orchestrator')
-from env import make_episode
-from model import OrchestratorNet
+from .env import make_episode
+from .model import OrchestratorNet
 
 DEV = torch.device('cpu')
 OBS_DIM = 8 * 9 + 5

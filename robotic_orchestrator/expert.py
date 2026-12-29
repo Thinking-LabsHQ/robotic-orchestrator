@@ -2,7 +2,7 @@
 bootstrap imitation learning. Also serves as the heuristic baseline that the
 learned policy must beat (O2).
 """
-from env import ACT_DELEGATE, ACT_PARALLEL, ACT_VERIFY, ACT_ROLLBACK, ACT_REPLAN, ACT_TERMINATE, SUBTASK_KINDS, AGENT_TYPES
+from .env import ACT_DELEGATE, ACT_PARALLEL, ACT_VERIFY, ACT_ROLLBACK, ACT_REPLAN, ACT_TERMINATE, SUBTASK_KINDS, AGENT_TYPES
 
 
 def best_agent(kind):

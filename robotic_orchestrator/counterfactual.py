@@ -15,9 +15,9 @@ import numpy as np
 import torch
 
 sys.path.insert(0, '/home/ubuntu/repos/visitor/robotic/orchestrator')
-from env import make_episode
-from model import OrchestratorNet
-from worldmodel import WorldModel
+from .env import make_episode
+from .model import OrchestratorNet
+from .worldmodel import WorldModel
 
 DEV = torch.device('cpu')
 
