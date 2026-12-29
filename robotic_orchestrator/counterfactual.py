@@ -1,3 +1,4 @@
+import os
 """O4: counterfactual planning with the world model.
 
 At each step, evaluate the top-k candidate high-level actions by imagined
@@ -14,7 +15,7 @@ import sys
 import numpy as np
 import torch
 
-sys.path.insert(0, '/home/ubuntu/repos/visitor/robotic/orchestrator')
+sys.path.insert(0, os.path.expanduser('~/repos/visitor/robotic/orchestrator'))
 from .env import make_episode
 from .model import OrchestratorNet
 from .worldmodel import WorldModel

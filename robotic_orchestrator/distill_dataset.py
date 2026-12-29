@@ -1,3 +1,4 @@
+import os
 """Generate the orchestration distillation dataset: episodes from the trained
 PPO policy, serialized as text (state -> decision) pairs.
 
@@ -16,7 +17,7 @@ import sys
 import numpy as np
 import torch
 
-sys.path.insert(0, '/home/ubuntu/repos/visitor/robotic/orchestrator')
+sys.path.insert(0, os.path.expanduser('~/repos/visitor/robotic/orchestrator'))
 from .env import make_episode, ACT_TERMINATE
 from .model import OrchestratorNet
 

@@ -1,3 +1,4 @@
+import os
 """O3: world model for the orchestrator - predicts action outcomes, enabling
 counterfactual reasoning and cost-aware planning.
 
@@ -15,7 +16,7 @@ import numpy as np
 import torch
 import torch.nn as nn
 
-sys.path.insert(0, '/home/ubuntu/repos/visitor/robotic/orchestrator')
+sys.path.insert(0, os.path.expanduser('~/repos/visitor/robotic/orchestrator'))
 from .env import make_episode
 from .model import OrchestratorNet
 

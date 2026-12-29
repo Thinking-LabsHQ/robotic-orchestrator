@@ -1,3 +1,4 @@
+import os
 """Orchestration-in-model proof of methodology: consolidate the distillation
 dataset into a language model's weights via the real trainer (T5 pipeline),
 then measure whether the model's generated decisions agree with the oracle
@@ -27,7 +28,7 @@ DEV = torch.device('cpu')
 CTX = 640
 
 
-def load_records(path='/home/ubuntu/robotic-lab/datasets/orchestrator_episodes_compact.jsonl'):
+def load_records(path=os.path.expanduser('~/robotic-lab/datasets/orchestrator_episodes_compact.jsonl')):
     records = []
     for line in open(path):
         records.append(json.loads(line))
